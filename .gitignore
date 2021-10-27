@@ -10,7 +10,6 @@
 /public/app/
 /nginx/*.log
 tags
-.env
 .env.backup
 .phpunit.result.cache
 Homestead.json
